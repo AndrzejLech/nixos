@@ -1,0 +1,4 @@
+sudo /run/current-system/bin/switch-to-configuration boot
+sudo nix-collect-garbage -d
+sudo nixos-rebuild switch
+nixos-rebuild list-generations
